@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toters Labs</title>
+<meta name="description" content="Toters Labs: free, useful software made in spare time. No ads, no accounts, no paywalls.">
+<style>
+:root{color-scheme:light dark;--field:#ffcc33;--ink:#17140a;--blue:#2b3fcf;--bg:light-dark(#fffdf6,#14120c);--txt:light-dark(#17140a,#f6f1e2);--mute:light-dark(#5d573f,#b9b19a);--card:light-dark(#fff,#1f1c13);--line:light-dark(#ece4c8,#3a3422)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--field);color:var(--ink)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:56px;padding-bottom:48px}
+h1{font-size:clamp(40px,8vw,64px);line-height:1.02;margin:0;letter-spacing:-.02em}
+.lead{font-size:clamp(22px,3.4vw,30px);font-weight:700;margin:10px 0 18px;line-height:1.15}
+.note{max-width:34em;margin:0}
+.hero svg{width:100%;height:auto;max-height:300px}
+h2{font-size:28px;margin:44px 0 14px}
+.card{display:block;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:20px;color:inherit;text-decoration:none}
+.card:hover,.card:focus-visible{border-color:light-dark(#2b3fcf,#9fb0ff);outline:none}
+.card b{font-size:22px;display:block}
+.card span{color:var(--mute)}
+.card i{display:inline-block;margin-top:12px;font-style:normal;font-weight:700;color:light-dark(#2b3fcf,#9fb0ff)}
+footer{margin:56px 0 32px;color:var(--mute);font-size:15px}
+.kofi{display:inline-block;margin-top:18px;background:var(--ink);color:var(--field);padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none}
+.kofi[href=""]{display:none}
+@media(max-width:680px){.hero{grid-template-columns:1fr;padding-top:40px;padding-bottom:32px}.hero svg{max-height:190px}}
+</style>
+</head>
+<body>
+<header><div class="wrap hero">
+  <div>
+    <h1>Toters Labs</h1>
+    <p class="lead">Free, useful software.</p>
+    <p class="note">Everything here is free. No ads, no accounts, no paywalls, no “download it and find out it’s locked” tricks. I build these in my spare time, for the fun of it.</p>
+    <!-- Set href to the Ko-fi page address to show this button. -->
+    <a class="kofi" href="" rel="noopener noreferrer">Support Toters Labs on Ko-fi</a>
+  </div>
+  <svg viewBox="0 0 320 240" role="img" aria-label="A workbench with a phone, a wrench and a gear">
+    <rect x="20" y="168" width="280" height="16" rx="4" fill="#17140a"/>
+    <rect x="40" y="184" width="14" height="44" fill="#17140a"/><rect x="266" y="184" width="14" height="44" fill="#17140a"/>
+    <rect x="58" y="62" width="76" height="106" rx="12" fill="#2b3fcf"/>
+    <rect x="66" y="76" width="60" height="70" rx="4" fill="#fffdf6"/>
+    <polyline points="72,132 86,118 98,124 118,96" fill="none" stroke="#2b3fcf" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="96" cy="156" r="4" fill="#fffdf6"/>
+    <g transform="translate(222 110)"><circle r="34" fill="#17140a"/><circle r="13" fill="#ffcc33"/>
+      <g fill="#17140a"><rect x="-8" y="-46" width="16" height="16" rx="3"/><rect x="-8" y="30" width="16" height="16" rx="3"/><rect x="-46" y="-8" width="16" height="16" rx="3"/><rect x="30" y="-8" width="16" height="16" rx="3"/></g></g>
+    <g transform="rotate(-28 170 150)"><rect x="140" y="146" width="70" height="12" rx="6" fill="#fffdf6" stroke="#17140a" stroke-width="3"/><circle cx="214" cy="152" r="14" fill="#fffdf6" stroke="#17140a" stroke-width="3"/><rect x="214" y="146" width="16" height="12" fill="#ffcc33"/></g>
+  </svg>
+</div></header>
+<main class="wrap">
+  <h2>Projects</h2>
+  <a class="card" href="/aba-tools/"><b>ABA Tools</b><span>Free tools for people who work in ABA (applied behavior analysis). First up: a session data tracker for your phone. Your data stays on your device.</span><i>Open ABA Tools →</i></a>
+  <footer>Toters Labs. Made for fun, given away free.</footer>
+</main>
+</body>
+</html>
